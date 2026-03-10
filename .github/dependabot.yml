@@ -57,3 +57,28 @@ updates:
     schedule:
       interval: "weekly"
     # Docker doesn't support cooldown
+
+  - package-ecosystem: docker
+    directory: /.clusterfuzzlite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /docs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /internal/engine/ingester/deps/testdata/simple-js
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /internal/engine/ingester/deps/testdata/simple-python
+    schedule:
+      interval: daily
+
+  - package-ecosystem: gomod
+    directory: /tools
+    schedule:
+      interval: daily
