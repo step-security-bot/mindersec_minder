@@ -9,6 +9,9 @@ on:
       - main
     paths:
       - "database/migrations/**"
+permissions:
+  contents: read
+
 jobs:
   update-docs-dbschema:
     runs-on: ubuntu-latest

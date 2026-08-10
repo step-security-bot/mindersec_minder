@@ -13,6 +13,9 @@ on:
   schedule:
     # Weekdays at noon GMT
     - cron: '00 12 * * 1-5'
+permissions:
+  contents: read
+
 jobs:
   check-helm:
     name: Build Helm chart

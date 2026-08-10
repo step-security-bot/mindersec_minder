@@ -9,6 +9,9 @@ on:
     paths:
       - 'database/migrations/*'
       - '.github/workflows/migrate-touch.yml'
+permissions:
+  contents: read
+
 jobs:
   verify-migrations:
     name: Don't touch existing migrations

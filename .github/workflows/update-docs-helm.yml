@@ -8,6 +8,9 @@ on:
       - main
     paths:
       - "deployment/**"
+permissions:
+  contents: read
+
 jobs:
   update-docs-helm:
     runs-on: ubuntu-latest
